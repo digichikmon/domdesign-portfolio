@@ -162,4 +162,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://domdesign.ca/fr/zayara-project.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://domdesign.ca/" />
   </url>
+  <url>
+    <loc>https://domdesign.ca/en/seve-project.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domdesign.ca/en/seve-project.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domdesign.ca/fr/seve-project.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domdesign.ca/" />
+  </url>
+  <url>
+    <loc>https://domdesign.ca/fr/seve-project.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://domdesign.ca/en/seve-project.html" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://domdesign.ca/fr/seve-project.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://domdesign.ca/" />
+  </url>
 </urlset>
