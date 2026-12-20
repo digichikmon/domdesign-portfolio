@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="dark"&&t!=="light"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)})();</script>
+
+  <title>SÈVE — Cold-Pressed Juice Concept · DomDesign</title>
+  <meta name="description" content="A self-directed concept case study: brand identity, packaging system and mobile storefront for SÈVE, a fictional premium cold-pressed juice line." />
+
+  <link rel="canonical" href="https://domdesign.ca/en/seve-project.html" />
+  <link rel="alternate" hreflang="en" href="https://domdesign.ca/en/seve-project.html" />
+  <link rel="alternate" hreflang="fr" href="https://domdesign.ca/fr/seve-project.html" />
+  <link rel="alternate" hreflang="x-default" href="https://domdesign.ca/" />
+
+  <meta property="og:title" content="SÈVE — Cold-Pressed Juice Concept · DomDesign" />
+  <meta property="og:description" content="A self-directed concept case study: brand identity, packaging system and mobile storefront for SÈVE, a fictional premium cold-pressed juice line." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://domdesign.ca/en/seve-project.html" />
+  <meta property="og:image" content="https://domdesign.ca/images/seve/cover-en.jpg" />
+
+  <link rel="icon" type="image/jpeg" href="../images/IMG_0182.jpeg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../style.css?v=20261114-6" />
+  <style>
+    /* SÈVE: page-scoped type and layout tweaks on top of the shared .vm case-study styles */
+    .seve .vm-wordmark { font-family: "Bodoni Moda", var(--ff-display); font-weight: 400; letter-spacing: .1em; margin-right: -.1em; }
+    .seve .seve-flavour { font-family: "Bodoni Moda", var(--ff-display); font-style: italic; font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1; }
+    .seve .vm-descriptor { font-family: "Inter", var(--ff-body); letter-spacing: .3em; margin-right: -.3em; font-size: .72rem; }
+    .seve .vm-palette { grid-template-columns: repeat(4, 1fr); }
+    .seve .vm-type { grid-template-columns: repeat(2, 1fr); }
+    .seve .vm-type-sample--display { font-family: "Bodoni Moda", var(--ff-display); font-style: normal; font-weight: 400; }
+    .seve .vm-type-sample--display em { color: var(--vm-oxblood); }
+    .seve .vm-type-sample--body { font-family: "Inter", var(--ff-body); font-weight: 400; }
+    .seve .seve-quote { font-family: "Bodoni Moda", var(--ff-display); font-style: italic; font-size: clamp(1.25rem, 2.4vw, 1.7rem); line-height: 1.4; max-width: 46ch; margin: 2rem 0 0; padding-left: 1.25rem; border-left: 2px solid var(--vm-oxblood); }
+    [data-theme="dark"] .seve .seve-quote { border-left-color: var(--vm-gold); }
+    .seve .vm-hero-img + .vm-hero-img { margin-top: 2rem; }
+    @media (max-width: 900px) { .seve .vm-palette { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .seve .vm-type { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="DomDesign — home">
+        <img class="brand-mark" src="../images/domdesign-logomark.png" alt="DomDesign logo mark" width="32" height="32" />
+        <span class="brand-name">DomDesign</span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="client-experience.html">Client Experience</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://projects.domdesign.ca/public/6984bc95d8ae4d000786a123" target="_blank" rel="noopener" class="nav-cta">Start Your Project</a>
+        <button type="button" class="theme-toggle" aria-pressed="false" aria-label="Dark mode" title="Dark mode"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg></button>
+        <div class="lang-switch" aria-label="Language"><span class="lang-switch-current">EN</span><span class="lang-switch-sep">/</span><a class="lang-switch-link" href="../fr/seve-project.html">FR</a></div>
+        <button class="nav-toggle" id="navToggle" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="vm seve" style="--vm-oxblood: #76121D; --vm-ivory: #F5EBDC; --vm-gold: #F5BF3B; --vm-ink: #2B211C; --vm-stone: #7A6F63; --vm-bone: #EADFCB; --vm-accent-light: #F5BF3B;">
+
+    <section class="page-hero">
+      <div class="container">
+        <p class="page-hero-label js-reveal">Self-Directed Concept Case Study · Brand Identity · Packaging · Mobile</p>
+        <h1 class="page-hero-title js-reveal">SÈVE — Cold-Pressed Juice</h1>
+        <p class="page-hero-sub js-reveal">
+          Identity, packaging and a mobile storefront for a fictional premium cold-pressed juice line. The idea: fruit, pressed into form.
+        </p>
+      </div>
+    </section>
+
+    <section class="case-page-section">
+      <div class="container">
+        <figure class="vm-hero-img js-reveal">
+          <img src="../images/seve/cover-en.jpg" alt="SÈVE presentation cover: the SÈVE wordmark and the line “Fruit, pressed into form.” beside three glass bottles of red, green and yellow juice on a stone slab" width="1920" height="1080" />
+          <figcaption>Fig. 01 · Presentation cover. SÈVE is a fictional brand; product imagery is AI-generated for this concept.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 01 OVERVIEW ================================================ -->
+    <section class="case-page-section">
+      <div class="container">
+        <div class="section-head js-reveal">
+          <span class="section-number">01</span>
+          <h2 class="section-title">Overview &amp; my role</h2>
+        </div>
+
+        <p class="case-page-lede js-reveal">
+          SÈVE is a self-initiated concept for a premium cold-pressed juice line: three flavours, one 250&nbsp;ml glass bottle, sold in cafés, specialty grocers and on a phone.
+        </p>
+
+        <p class="case-page-text js-reveal">
+          The brand, the flavours and every product detail are fictional. I set the creative direction and strategy, then designed the identity, the packaging system and the mobile storefront, and presented the whole system in a seven-slide deck.
+        </p>
+
+        <ul class="case-page-list js-stagger">
+          <li>Find a position between the two usual looks for juice: clinical and rustic.</li>
+          <li>Build a wordmark, palette and type system that hold three flavours together as one family.</li>
+          <li>Design a bottle and label hierarchy that new flavours can join without noise.</li>
+          <li>Carry the bottle onto a phone, so the shop feels like the product.</li>
+        </ul>
+
+        <dl class="case-meta js-reveal" style="margin-top: 2.5rem;">
+          <div><dt>Role</dt><dd>Creative direction, strategy, packaging &amp; mobile concept</dd></div>
+          <div><dt>Tools</dt><dd>Figma, Figma Slides, AI-assisted imagery</dd></div>
+          <div><dt>Type</dt><dd>Self-directed concept case study</dd></div>
+          <div><dt>Focus</dt><dd>Brand identity, packaging &amp; mobile commerce</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 02 BRIEF =================================================== -->
+    <section class="case-page-section">
+      <div class="container">
+        <div class="section-head js-reveal">
+          <span class="section-number">02</span>
+          <h2 class="section-title">Design brief</h2>
+        </div>
+
+        <ul class="case-page-list js-stagger">
+          <li><strong>Product.</strong> Cold-pressed juice in 250&nbsp;ml glass bottles: Grenadine (pomegranate), Verte (green apple, cucumber, lime) and Citron (lemon, ginger).</li>
+          <li><strong>Audience.</strong> Urban, design-conscious food lovers aged 25 to 40, plus hospitality and retail buyers who need a product that sells itself on the shelf.</li>
+          <li><strong>Where.</strong> Specialty grocers, cafés, boutique hotels and mobile commerce.</li>
+          <li><strong>Feel.</strong> Cultivated, juicy, calm, sensory, direct, modern.</li>
+          <li><strong>Avoid.</strong> Neon wellness, generic splashes, plastic packs, anything preachy, clinical, hyperactive or trend-chasing.</li>
+        </ul>
+
+        <div class="case-callout js-reveal">
+          <p><strong>Design challenge:</strong> Cold-pressed juice tends to look either clinical (sterile white, health claims, labels that read like a supplement panel) or rustic (kraft paper, hand-drawn leaves). Both feel predictable. SÈVE needed a third way.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 CONCEPT ================================================= -->
+    <section class="case-page-section">
+      <div class="container">
+        <div class="section-head js-reveal">
+          <span class="section-number">03</span>
+          <h2 class="section-title">Concept: precision + abundance</h2>
+        </div>
+
+        <p class="case-page-text js-reveal">
+          <em>Sève</em> is French for sap: the concentrated vitality flowing through a plant. The brand answers the challenge by pairing two things that rarely meet in this category. Typographic restraint brings quality. Fruit texture, natural light and saturated flavour colour bring appetite.
+        </p>
+
+        <p class="seve-quote js-reveal">“For flavour-led people who care about where and how they consume, SÈVE is the cold-pressed juice brand that makes real fruit feel more considered: direct, tactile and beautifully composed.”</p>
+
+        <div class="lost-cases js-stagger" style="margin-top: 2.5rem;">
+          <details class="lost-project" open>
+            <summary><span class="lost-no">A.</span> Editorial, never corporate</summary>
+            <div class="lost-body"><p>A high-contrast serif wordmark with a confident grave accent sets the tone. Everything practical (ingredients, size, price) is set in a quiet grotesk so it never competes.</p></div>
+          </details>
+          <details class="lost-project">
+            <summary><span class="lost-no">B.</span> One colour per flavour</summary>
+            <div class="lost-body"><p>Each flavour owns one saturated colour, held to a single field or detail. A warm cream base keeps the whole collection calm on the shelf and on screen.</p></div>
+          </details>
+          <details class="lost-project">
+            <summary><span class="lost-no">C.</span> The real fruit does the talking</summary>
+            <div class="lost-body"><p>Clear glass keeps the juice colour visible. Macro fruit in direct sun, stone surfaces and uncoated paper with a blind emboss give the brand texture without decoration.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 MOODBOARD =============================================== -->
+    <section class="case-page-section">
+      <div class="container">
+        <div class="section-head js-reveal">
+          <span class="section-number">04</span>
+          <h2 class="section-title">Moodboard</h2>
+        </div>
+
+        <p class="case-page-text js-reveal">
+          The moodboard fixed the direction before any design work: macro fruit in direct sun, clear glass with brushed caps, a design-led café counter as the setting, and uncoated stock with a blind emboss as the material.
+        </p>
+
+        <figure class="vm-hero-img js-reveal" style="margin-top: 2rem;">
+          <img src="../images/seve/moodboard-en.jpg" alt="SÈVE moodboard: pomegranate macro, three juice bottles in clear glass, sliced apple, cucumber and lime, lemon and ginger, a sunlit café counter, a blind-embossed emblem, four colour swatches and type samples" loading="lazy" width="1920" height="1300" />
+          <figcaption>Fig. 02 · Moodboard. All imagery is AI-generated for this concept.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 05 LOGO ==================================================== -->
+    <section class="case-page-section">
+      <div class="container">
+        <div class="section-head js-reveal">
+          <span class="section-number">05</span>
+          <h2 class="section-title">Wordmark &amp; flavour names</h2>
+        </div>
+
+        <p class="case-page-text js-reveal">
+          The wordmark is set in Bodoni Moda, a high-contrast editorial serif, with the grave accent kept as a deliberate detail. Flavour names use the same family in italic, so each bottle reads as part of the brand before you see its colour.
+        </p>
+
+        <div class="vm-boards js-stagger">
+          <div class="vm-board vm-board--oxblood vm-board--wide">
+            <span class="vm-board-label">Primary wordmark · on Pomegranate</span>
+            <div class="vm-wordmark">SÈVE</div>
+            <div class="vm-descriptor">Cold-pressed juice</div>
+          </div>
+          <div class="vm-board vm-board--ivory">
+            <span class="vm-board-label">Wordmark · on Warm Cream</span>
+            <div class="vm-wordmark vm-wordmark--sm" style="color: var(--vm-ink);">SÈVE</div>
+          </div>
+          <div class="vm-board vm-board--ivory">
+            <span class="vm-board-label">Flavour name · Grenadine</span>
+            <div class="seve-flavour" style="color: var(--vm-oxblood);">Grenadine</div>
+          </div>
+          <div class="vm-board" style="background: #3D5A1D; color: #F5EBDC;">
+            <span class="vm-board-label">Flavour name · on Leaf</span>
+            <div class="seve-flavour">Verte</div>
+          </div>
+          <div class="vm-board" style="background: #F5BF3B; color: #2B211C;">
+            <span class="vm-board-label">Flavour name · on Citrus</span>
+            <div class="seve-flavour">Citron</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 COLOUR ================================================== -->
+    <section class="case-page-section">
+      <div class="container">
+        <div class="section-head js-reveal">
+          <span class="section-number">06</span>
+          <h2 class="section-title">Colour palette</h2>
+        </div>
+
+        <p class="case-page-text js-reveal">
+          One quiet base and three flavour colours taken straight from the fruit. Each saturated colour stays in a single field or detail, so the collection never gets loud.
+        </p>
+
+        <div class="vm-palette js-stagger">
+          <div class="vm-swatch"><div class="vm-swatch-chip" style="background:#F5EBDC"></div><p class="vm-swatch-name">Warm Cream</p><p class="vm-swatch-meta">#F5EBDC<br>Base · the quiet field</p></div>
+          <div class="vm-swatch"><div class="vm-swatch-chip" style="background:#76121D"></div><p class="vm-swatch-name">Pomegranate</p><p class="vm-swatch-meta">#76121D<br>Grenadine</p></div>
+          <div class="vm-swatch"><div class="vm-swatch-chip" style="background:#3D5A1D"></div><p class="vm-swatch-name">Leaf</p><p class="vm-swatch-meta">#3D5A1D<br>Verte</p></div>
+          <div class="vm-swatch"><div class="vm-swatch-chip" style="background:#F5BF3B"></div><p class="vm-swatch-name">Citrus</p><p class="vm-swatch-meta">#F5BF3B<br>Citron</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 TYPE ==================================================== -->
+    <section class="case-page-section">
+      <div class="container">
+        <div class="section-head js-reveal">
+          <span class="section-number">07</span>
+          <h2 class="section-title">Typography</h2>
+        </div>
+
+        <p class="case-page-text js-reveal">
+          Two families, one job each. The serif carries the brand and the flavour names. The grotesk handles everything you need to read quickly.
+        </p>
+
+        <div class="vm-type js-stagger">
+          <div class="vm-type-card">
+            <p class="vm-type-role">Display · wordmark &amp; flavours</p>
+            <p class="vm-type-sample vm-type-sample--display">Fruit, <em>pressed</em> into form.</p>
+            <p class="vm-type-name">Bodoni Moda · Regular &amp; Italic</p>
+          </div>
+          <div class="vm-type-card">
+            <p class="vm-type-role">Utility · ingredients, size, price</p>
+            <p class="vm-type-sample vm-type-sample--body">Pomegranate · cold-pressed juice<br>250 ml · 6,50 $<br>Add to basket</p>
+            <p class="vm-type-name">Inter · Regular &amp; Medium</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 PACKAGING =============================================== -->
+    <section class="case-page-section">
+      <div class="container">
+        <div class="section-head js-reveal">
+          <span class="section-number">08</span>
+          <h2 class="section-title">Packaging system</h2>
+        </div>
+
+        <p class="case-page-text js-reveal">
+          Three 250&nbsp;ml bottles, one shared hierarchy: wordmark, flavour name, “cold-pressed juice”, fruit emblem and the 250&nbsp;ml marker. Clear glass, a brushed metal cap and an uncoated cream label with a blind emboss. The flavour colour stays in one field, so new flavours join the family without noise.
+        </p>
+
+        <figure class="vm-hero-img js-reveal" style="margin-top: 2rem;">
+          <img src="../images/seve/packaging-en.jpg" alt="Packaging slide: three SÈVE bottles in pomegranate red, leaf green and citrus yellow, each with a cream label showing the wordmark, flavour name, “cold-pressed juice”, a fruit emblem and 250 ml" loading="lazy" width="1600" height="900" />
+          <figcaption>Fig. 03 · Packaging system, from the presentation deck.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 09 MOBILE ================================================== -->
+    <section class="case-page-section">
+      <div class="container">
+        <div class="section-head js-reveal">
+          <span class="section-number">09</span>
+          <h2 class="section-title">Mobile storefront</h2>
+        </div>
+
+        <p class="case-page-text js-reveal">
+          The bottle, continued on a phone. The storefront keeps the warm-paper ground, large fruit imagery and generous type, and turns them into a shop.
+        </p>
+
+        <ul class="case-page-list js-stagger">
+          <li><strong>Discover.</strong> The collection reads at a glance, by name and by colour.</li>
+          <li><strong>Detail.</strong> Each bottle is treated as an object worth lingering over.</li>
+          <li><strong>Basket.</strong> Size, quantity and “Add to basket” always stay within thumb reach.</li>
+        </ul>
+
+        <figure class="vm-hero-img js-reveal" style="margin-top: 2rem;">
+          <img src="../images/seve/mobile-en.jpg" alt="Two phone screens on a leaf-green background: a collection list with Grenadine, Verte and Citron cards, and a Grenadine product page with a pomegranate photo, price and an Add to basket button" loading="lazy" width="1600" height="900" />
+          <figcaption>Fig. 04 · Mobile storefront concept. Product names and prices are illustrative.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 10 OUTCOME ================================================= -->
+    <section class="case-page-section">
+      <div class="container">
+        <div class="section-head js-reveal">
+          <span class="section-number">10</span>
+          <h2 class="section-title">Outcome: tactile instead of trendy</h2>
+        </div>
+
+        <ul class="case-page-list js-stagger">
+          <li>All three flavours read as one family and are easy to tell apart in under three seconds.</li>
+          <li>Premium without feeling exclusive or luxury-coded.</li>
+          <li>An obvious line from the physical bottle to the digital storefront.</li>
+          <li>A structure that extends to new flavours, multipacks and retail touchpoints.</li>
+        </ul>
+
+        <div class="case-callout js-reveal">
+          <p><strong>Next step in a real rollout:</strong> shelf tests, flavour-recognition checks and short buyer interviews before anything goes to print.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING CTA ================================================ -->
+    <section class="case-page-section" style="border-bottom: none;">
+      <div class="container">
+        <div class="case-page-cta js-reveal">
+          <div>
+            <h2>Launching a food or drink brand?</h2>
+            <p>Identity, packaging and a storefront that feel like one product, scoped to your budget and timeline from the first conversation.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="https://projects.domdesign.ca/public/6984bc95d8ae4d000786a123" target="_blank" rel="noopener" class="btn btn-primary">Start Your Project</a>
+            <a href="projects.html" class="btn btn-ghost">View more projects</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-brand">DomDesign &copy; <span id="year">2026</span></p>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="services.html">Services</a>
+        <a href="client-experience.html">Client Experience</a>
+        <a href="contact.html">Contact</a>
+        <span class="footer-lang" aria-label="Language"><span class="lang-switch-current">EN</span><span class="lang-switch-sep">/</span><a class="lang-switch-link" href="../fr/seve-project.html">FR</a></span>
+      </nav>
+      <p class="footer-meta"><a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg class="back-to-top-ring" viewBox="0 0 44 44" aria-hidden="true">
+      <circle class="back-to-top-ring-track" cx="22" cy="22" r="19" />
+      <circle class="back-to-top-ring-progress" cx="22" cy="22" r="19" />
+    </svg>
+    <span class="back-to-top-arrow">↑</span>
+  </button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="../script.js"></script>
+</body>
+</html>
